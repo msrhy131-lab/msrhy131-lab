@@ -1,16 +1,16 @@
-## Hi there 👋
+# مرحباً بكم في مساحتي البرمجية والأكاديمية 👋 | السيدة ماي (`msrhy131-lab`)
 
-<!--
-**msrhy131-lab/msrhy131-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+أهلاً وسهلاً بكم في حسابي على **GitHub**، حيث أجمع بين البحث الأكاديمي، والحلول البرمجية المفتوحة، واستكشاف أدوات الذكاء الاصطناعي الحديثة.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 أبرز المشاريع والاهتمامات
+
+* 📱 **[Threads-Direct Downloader](https://github.com):** أداة خيرية مجانية ومفتوحة المصدر لتحميل مقاطع الفيديو من المواضيع مباشرة على نظام أندرويد عبر زر المشاركة (بنسختي Full & Lite).
+* 🤖 **[GitHub Copilot App](https://github.com):** استكشاف ومتابعة تجربة سطح المكتب الحديثة لتوجيه وكلاء الذكاء الاصطناعي البرمجيين (AI Coding Agents).
+* 🛠️ **التقنيات والأدوات:** البرمجة النصية (`Shell / Bash`)، بيئات أندرويد (`Termux`)، وأتمتة المهام البحثية والتقنية.
+
+---
+
+### 📫 للتواصل
+* **البريد الإلكتروني:** `msrhy131@gmail.com`
